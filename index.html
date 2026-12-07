@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#180f20"><title>Birthday Surprise 💗</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+<header class="topline"><span>✦ A LITTLE SURPRISE ✦</span><span id="page-count">1 / 5</span></header>
+<section class="page active">
+<p class="eyebrow">TODAY IS ALL ABOUT YOU</p><h1 id="main-title">Happy Birthday!</h1><p id="main-subtitle" class="subtitle"></p>
+<div class="hero-frame"><img id="hero-image" alt="Birthday girl"><span class="photo-heart">♥</span></div>
+<p class="soft-line">Wishing you a day as lovely as you are ✨</p><button class="next">Next →</button>
+</section>
+<section class="page">
+<p class="eyebrow">A LITTLE NOTE FOR YOU</p><h2 id="thought-heading"></h2>
+<div class="thought-layout"><img id="thought-top" class="thought-photo top-photo" alt="Memory">
+<div class="thought-card"><p id="thought-text"></p></div><img id="thought-bottom" class="thought-photo bottom-photo" alt="Memory"></div>
+<button class="next">Next →</button>
+</section>
+<section class="page">
+<p class="eyebrow">A MEMORY TO KEEP</p><h2>Just for you 🎞️</h2>
+<div class="video-frame"><video id="birthday-video" controls playsinline preload="metadata"></video><div id="video-placeholder">Put <b>her-video.mp4</b> in the same GitHub folder as index.html</div></div>
+<p id="video-caption" class="soft-line"></p><button class="next">Next →</button>
+</section>
+<section class="page">
+<p class="eyebrow">WHAT MAKES YOU, YOU</p><h2>Little things I love about you 💕</h2><div id="points-list" class="points-list"></div><button class="next">Next →</button>
+</section>
+<section class="page">
+<p class="eyebrow">ONE LAST THING</p><div class="final-heart">♡</div><h2 id="thanks-heading"></h2>
+<p id="thanks-text" class="thanks-text"></p><p class="birthday-signoff">With lots of love ✨</p><button class="next" id="restart">Start again ↻</button>
+</section>
+<footer><span>Made with ♥</span><span>♪ music throughout</span></footer>
+</main>
+<audio id="bgm" loop preload="auto"></audio><script src="app.js"></script>
+</body></html>

@@ -1,0 +1,29 @@
+{
+  "title": "Happy Birthday!",
+  "subtitle": "A little surprise made just for you 💗",
+  "heroImage": "her-photo.jpg",
+  "backgroundMusic": "birthday-music.mp3",
+  "thoughts": {
+    "imageTopRight": "thought-top.jpg",
+    "imageBottomLeft": "thought-bottom.jpg",
+    "heading": "A few words from my heart",
+    "text": "You make ordinary moments feel special. I hope your day is filled with the same happiness you bring to the people around you. 💕"
+  },
+  "video": {
+    "src": "her-video.mp4",
+    "caption": "A few memories to make you smile"
+  },
+  "points": [
+    "Your smile can make a difficult day better. 😊",
+    "You have a heart that makes people feel special. 💗",
+    "Your little quirks make you wonderfully unique.",
+    "You deserve all the happiness in the world. ✨",
+    "Never stop being your amazing self!"
+  ],
+  "thankYou": {
+    "heading": "Thank you for being you",
+    "text": "Thank you for all the laughter, memories and little moments. I hope this year brings you endless reasons to smile. Happy Birthday! 🎂💖"
+  },
+  "nextButtonText": "Next →",
+  "lastButtonText": "Start again ↻"
+}
